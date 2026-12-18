@@ -1,0 +1,1 @@
+conda create -n bci-keyboard python=3.10 tensorflow=2.9 jupyter h5py keras=2.9  matplotlib scipy=1.12 pandas pyside2
